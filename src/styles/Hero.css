@@ -1,0 +1,46 @@
+.hero {
+  position: relative;
+  min-height: calc(100vh - 72px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: -25%;
+  background: conic-gradient(from 45deg, rgba(111, 136, 255, 0.23), rgba(154, 107, 255, 0.13), transparent 70%);
+  animation: rotateGlow 16s linear infinite;
+}
+
+.hero__content {
+  position: relative;
+  text-align: center;
+}
+
+.hero__eyebrow {
+  color: #b7c7f6;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 7vw, 4rem);
+  margin-bottom: 0.7rem;
+}
+
+.hero__tagline {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: var(--muted);
+  margin-bottom: 1.8rem;
+}
+
+@keyframes rotateGlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
