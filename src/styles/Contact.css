@@ -1,0 +1,39 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 1.2rem;
+}
+
+.contact-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 1.2rem;
+  color: var(--muted);
+}
+
+.contact-links li + li {
+  margin-top: 0.65rem;
+}
+
+.contact-links a {
+  color: #c3d3ff;
+}
+
+.map-card {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.map-card iframe {
+  width: 100%;
+  min-height: 300px;
+  border: 0;
+}
+
+@media (max-width: 860px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}

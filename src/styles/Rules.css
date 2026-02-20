@@ -1,0 +1,26 @@
+.rules-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.rule-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+}
+
+.rule-card h3 {
+  font-size: 1.05rem;
+}
+
+.rule-card ul {
+  margin: 0;
+  padding-left: 1rem;
+  color: var(--muted);
+}
+
+.rule-card li + li {
+  margin-top: 0.45rem;
+}
